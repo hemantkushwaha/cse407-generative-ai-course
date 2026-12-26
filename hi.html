@@ -120,9 +120,23 @@
       </div>
     </section>
 
+
+    <section class="section section-tint" id="simulation">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow eyebrow-dark">06 / इंटरएक्टिव अधिगम संसाधन</p><h2>Retrieval-Augmented Generation workflow को समझें</h2></div>
+          <p class="section-intro">Retrieval, context construction, source grounding और unsupported answers के जोखिम को browser-based simulation में समझें। किसी external API की आवश्यकता नहीं है।</p>
+        </div>
+        <div class="resource-card" style="padding:12px 12px 4px;min-height:0">
+          <iframe id="ragSimulationFrame" src="rag-simulation.html" title="CSE407 के लिए Interactive RAG Workflow Explorer" loading="lazy" style="display:block;width:100%;height:900px;border:0;border-radius:12px;background:#f5f8fa"></iframe>
+          <p style="padding:0 10px 10px;font-size:12px"><a href="rag-simulation.html" target="_blank" rel="noopener">Interactive simulation अलग tab में खोलें</a></p>
+        </div>
+      </div>
+    </section>
+
     <section class="section section-tint" id="assessment">
       <div class="container two-col">
-        <div><p class="eyebrow eyebrow-dark">06 / मूल्यांकन योजना</p><h2>मूल्यांकन का संक्षिप्त विवरण</h2><p class="body-copy">नीचे दिए गए अंक CSE407 सिद्धांत पाठ्यक्रम में उपलब्ध कराई गई मूल्यांकन योजना के अनुसार हैं। वास्तविक तिथियाँ और मूल्यांकन अवधि आधिकारिक परीक्षा कैलेंडर जारी होने के बाद जोड़ी जाएँगी।</p></div>
+        <div><p class="eyebrow eyebrow-dark">07 / मूल्यांकन योजना</p><h2>मूल्यांकन का संक्षिप्त विवरण</h2><p class="body-copy">नीचे दिए गए अंक CSE407 सिद्धांत पाठ्यक्रम में उपलब्ध कराई गई मूल्यांकन योजना के अनुसार हैं। वास्तविक तिथियाँ और मूल्यांकन अवधि आधिकारिक परीक्षा कैलेंडर जारी होने के बाद जोड़ी जाएँगी।</p></div>
         <div class="assessment-panel">
           <div class="assessment-row"><div><strong>परीक्षा 1</strong><span>पाठ्यक्रम मूल्यांकन घटक</span></div><b>15</b></div>
           <div class="assessment-row"><div><strong>परीक्षा 2</strong><span>पाठ्यक्रम मूल्यांकन घटक</span></div><b>15</b></div>
@@ -135,12 +149,15 @@
 
     <section class="section" id="contact">
       <div class="container contact-panel">
-        <div><p class="eyebrow eyebrow-dark">07 / पाठ्यक्रम सहायता</p><h2>पाठ्यक्रम से संबंधित प्रश्न हैं?</h2><p>शैक्षणिक प्रश्नों के लिए आधिकारिक विश्वविद्यालय संचार माध्यम या संस्थान के Learning Management System के माध्यम से Course Coordinator से संपर्क करें।</p></div>
+        <div><p class="eyebrow eyebrow-dark">08 / पाठ्यक्रम सहायता</p><h2>पाठ्यक्रम से संबंधित प्रश्न हैं?</h2><p>शैक्षणिक प्रश्नों के लिए आधिकारिक विश्वविद्यालय संचार माध्यम या संस्थान के Learning Management System के माध्यम से Course Coordinator से संपर्क करें।</p></div>
         <div class="contact-meta"><span>Course Coordinator</span><strong>कंप्यूटर साइंस एवं इंजीनियरिंग विभाग</strong><span>संस्थान</span><strong>CGC University Mohali</strong><small>आधिकारिक Faculty Email / Office Hours की पुष्टि के बाद यहाँ जोड़े जा सकते हैं।</small></div>
       </div>
     </section>
   </main>
   <footer class="site-footer"><div class="container footer-wrap"><div><strong>CSE407 · Generative AI</strong><p>कंप्यूटर साइंस एवं इंजीनियरिंग · CGC University Mohali</p></div><div class="footer-note">यह पाठ्यक्रम पृष्ठ शैक्षणिक मार्गदर्शन के लिए है। विश्वविद्यालय का औपचारिक रूप से अनुमोदित पाठ्यक्रम और आधिकारिक सूचनाएँ सर्वोपरि होंगी।</div></div></footer>
   <script src="script-hi.js"></script>
+<script>
+(function(){const frame=document.getElementById('ragSimulationFrame');if(!frame)return;window.addEventListener('message',function(event){if(event.origin!==window.location.origin||event.source!==frame.contentWindow)return;const d=event.data;if(d&&d.type==='cse407-rag-height'&&Number.isFinite(d.height)){frame.style.height=Math.max(850,Math.min(d.height+24,4000))+'px';}});frame.addEventListener('load',function(){try{frame.style.height=Math.max(850,Math.min(frame.contentDocument.documentElement.scrollHeight+24,4000))+'px';}catch(e){}});})();
+</script>
 </body>
 </html>

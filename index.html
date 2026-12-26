@@ -24,6 +24,7 @@
         <a href="#curriculum">Modules</a>
         <a href="#schedule">Schedule</a>
         <a href="#resources">Resources</a>
+        <a href="#simulation">Interactive Lab</a>
         <a href="#assessment">Assessment</a>
         <a href="#contact">Contact</a>
         <a class="lang-switch" href="hi.html" lang="hi" aria-label="हिन्दी में देखें">हिन्दी</a>
@@ -137,9 +138,23 @@
       </div>
     </section>
 
+
+    <section class="section section-tint" id="simulation">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow eyebrow-dark">06 / INTERACTIVE LEARNING RESOURCE</p><h2>Explore a Retrieval-Augmented Generation workflow</h2></div>
+          <p class="section-intro">Run a guided browser-based simulation to inspect retrieval, context construction, source grounding and unsupported-answer risks. No external API is required.</p>
+        </div>
+        <div class="resource-card" style="padding:12px 12px 4px;min-height:0">
+          <iframe id="ragSimulationFrame" src="rag-simulation.html" title="Interactive RAG Workflow Explorer for CSE407" loading="lazy" style="display:block;width:100%;height:900px;border:0;border-radius:12px;background:#f5f8fa"></iframe>
+          <p style="padding:0 10px 10px;font-size:12px"><a href="rag-simulation.html" target="_blank" rel="noopener">Open the interactive simulation in a separate tab</a></p>
+        </div>
+      </div>
+    </section>
+
     <section class="section section-tint" id="assessment">
       <div class="container two-col">
-        <div><p class="eyebrow eyebrow-dark">06 / ASSESSMENT PLAN</p><h2>Assessment at a glance</h2><p class="body-copy">The marks distribution below is reproduced from the supplied CSE407 theory syllabus. Actual dates and assessment windows will be added only after the official examination calendar is issued.</p></div>
+        <div><p class="eyebrow eyebrow-dark">07 / ASSESSMENT PLAN</p><h2>Assessment at a glance</h2><p class="body-copy">The marks distribution below is reproduced from the supplied CSE407 theory syllabus. Actual dates and assessment windows will be added only after the official examination calendar is issued.</p></div>
         <div class="assessment-panel">
           <div class="assessment-row"><div><strong>Examination 1</strong><span>Course assessment component</span></div><b>15</b></div>
           <div class="assessment-row"><div><strong>Examination 2</strong><span>Course assessment component</span></div><b>15</b></div>
@@ -152,7 +167,7 @@
 
     <section class="section" id="contact">
       <div class="container contact-panel">
-        <div><p class="eyebrow eyebrow-dark">07 / COURSE SUPPORT</p><h2>Questions about the course?</h2><p>For academic queries, contact the course coordinator through the official university communication channel or the institution's learning management system.</p></div>
+        <div><p class="eyebrow eyebrow-dark">08 / COURSE SUPPORT</p><h2>Questions about the course?</h2><p>For academic queries, contact the course coordinator through the official university communication channel or the institution's learning management system.</p></div>
         <div class="contact-meta"><span>Course coordinator</span><strong>Department of Computer Science &amp; Engineering</strong><span>Institution</span><strong>CGC University Mohali</strong><small>Official faculty email / office hours can be added here after confirmation.</small></div>
       </div>
     </section>
@@ -162,5 +177,8 @@
     <div class="container footer-wrap"><div><strong>CSE407 · Generative AI</strong><p>Computer Science &amp; Engineering · CGC University Mohali</p></div><div class="footer-note">Course information is provided for academic guidance. The formally approved university syllabus and official notices take precedence.</div></div>
   </footer>
   <script src="script.js"></script>
+<script>
+(function(){const frame=document.getElementById('ragSimulationFrame');if(!frame)return;window.addEventListener('message',function(event){if(event.origin!==window.location.origin||event.source!==frame.contentWindow)return;const d=event.data;if(d&&d.type==='cse407-rag-height'&&Number.isFinite(d.height)){frame.style.height=Math.max(850,Math.min(d.height+24,4000))+'px';}});frame.addEventListener('load',function(){try{frame.style.height=Math.max(850,Math.min(frame.contentDocument.documentElement.scrollHeight+24,4000))+'px';}catch(e){}});})();
+</script>
 </body>
 </html>
